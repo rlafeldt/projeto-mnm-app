@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "447957139757",
+    "project_id": "projetomnm-aeea9",
+    "storage_bucket": "projetomnm-aeea9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:447957139757:android:ac743e24c4bc35a9e253a4",
+        "android_client_info": {
+          "package_name": "com.example.projeto_mnm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "447957139757-uoi6sbgc5dar6lhafab14agqva1gnd1o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARsY5yYKS-zvRkXNLkHwg5lYccNlSXIO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "447957139757-uoi6sbgc5dar6lhafab14agqva1gnd1o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "447957139757-0l5dsukt9p49unol6jo2vqtgplgfv166.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.MNM.mnmApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
